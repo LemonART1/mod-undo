@@ -4,7 +4,7 @@
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .chip-btn{background:#202027;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-weight:600}
 .chip-btn:hover{border-color:var(--border-2);color:var(--text)}
-.chip-btn.on{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+.chip-btn.on{background:var(--panel-2);border-color:var(--accent);color:var(--text)}
 .table-wrap{overflow:auto;max-height:46vh}
 .path-cell{word-break:break-all}
 .kind-added{color:var(--success)}
